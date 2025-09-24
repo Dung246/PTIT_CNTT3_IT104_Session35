@@ -1,0 +1,36 @@
+.sidebar {
+  background-color: #001f3f;
+  color: white;
+  height: 100vh;
+  padding: 10px;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.sidebar.full {
+  width: 200px;
+}
+
+.sidebar.collapsed {
+  width: 60px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.menu-item span {
+  margin-left: 10px;
+}
+
+.toggle-btn {
+  margin-top: 20px;
+  padding: 8px;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
